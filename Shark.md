@@ -1,6 +1,6 @@
-Shark tool is a Future of phishing 
+###  **Shark tool is a Future of phishing **
 
-Futures
+## _**Futures**_
 
 1. Work on root or non-root both
 
@@ -13,3 +13,5 @@ Futures
 5. Non brokeble
 
 6. Free of cost
+
+[Download](https://github.com/thebhikandeshmukh/shark)
